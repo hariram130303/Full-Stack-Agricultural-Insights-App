@@ -1,9 +1,3 @@
-Here’s the improved **`README.md`** version in Markdown format for your SmartFarm project.
-You can save this as `README.md` directly in your repo.
-
----
-
-```markdown
 # 🌾 SmartFarm – Full Stack Agriculture Management System
 
 **SmartFarm** is a full-stack web application built for **farmers, agriculture experts, and government administrators**.  
