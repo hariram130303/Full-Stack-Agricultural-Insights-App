@@ -118,8 +118,8 @@ Runs on: http://localhost:3000
   
 🙋‍♂ Developer Info  
   
-Name: Ashutosh Kale  
+Name: Hari Ram  
   
-GitHub: ashukk16  
+GitHub: hariram130303
   
-Email: ashutoshkale9850@gmail.com  
+Email: tmhariram@gmail.com  
