@@ -119,8 +119,4 @@ Runs on: [http://localhost:3000](http://localhost:3000)
 
 **Name:** Hari Ram
 **GitHub:** [Github](https://github.com/hariram130303)
-**Email:** [Mail to me](mailto:tmhariram@gmail.com)
-
-```
-
----
+**Email:** [tmhariram@gmail.com](mailto:tmhariram@gmail.com)
